@@ -1,0 +1,14 @@
+C:\Users\sales\source\repos\Week 2 Workshop\Week 2 Workshop\bin\Debug\net9.0\Week 2 Workshop.exe
+C:\Users\sales\source\repos\Week 2 Workshop\Week 2 Workshop\bin\Debug\net9.0\Week 2 Workshop.deps.json
+C:\Users\sales\source\repos\Week 2 Workshop\Week 2 Workshop\bin\Debug\net9.0\Week 2 Workshop.runtimeconfig.json
+C:\Users\sales\source\repos\Week 2 Workshop\Week 2 Workshop\bin\Debug\net9.0\Week 2 Workshop.dll
+C:\Users\sales\source\repos\Week 2 Workshop\Week 2 Workshop\bin\Debug\net9.0\Week 2 Workshop.pdb
+C:\Users\sales\source\repos\Week 2 Workshop\Week 2 Workshop\obj\Debug\net9.0\Week 2 Workshop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sales\source\repos\Week 2 Workshop\Week 2 Workshop\obj\Debug\net9.0\Week 2 Workshop.AssemblyInfoInputs.cache
+C:\Users\sales\source\repos\Week 2 Workshop\Week 2 Workshop\obj\Debug\net9.0\Week 2 Workshop.AssemblyInfo.cs
+C:\Users\sales\source\repos\Week 2 Workshop\Week 2 Workshop\obj\Debug\net9.0\Week 2 Workshop.csproj.CoreCompileInputs.cache
+C:\Users\sales\source\repos\Week 2 Workshop\Week 2 Workshop\obj\Debug\net9.0\Week 2 Workshop.dll
+C:\Users\sales\source\repos\Week 2 Workshop\Week 2 Workshop\obj\Debug\net9.0\refint\Week 2 Workshop.dll
+C:\Users\sales\source\repos\Week 2 Workshop\Week 2 Workshop\obj\Debug\net9.0\Week 2 Workshop.pdb
+C:\Users\sales\source\repos\Week 2 Workshop\Week 2 Workshop\obj\Debug\net9.0\Week 2 Workshop.genruntimeconfig.cache
+C:\Users\sales\source\repos\Week 2 Workshop\Week 2 Workshop\obj\Debug\net9.0\ref\Week 2 Workshop.dll
